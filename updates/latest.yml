@@ -1,8 +1,8 @@
-version: 1.6.2
+version: 1.6.3
 files:
-  - url: NanatopiaPet-Setup-1.6.2.exe
-    sha512: 0ybXaQpPwb4sNesG2yhu52wOLwy8B3r9VzVl50vzGk4e0kdckHV7D+zhQpAm2Ksyc0zdnmwrStWfdyz6Q34Cig==
-    size: 103871384
-path: NanatopiaPet-Setup-1.6.2.exe
-sha512: 0ybXaQpPwb4sNesG2yhu52wOLwy8B3r9VzVl50vzGk4e0kdckHV7D+zhQpAm2Ksyc0zdnmwrStWfdyz6Q34Cig==
-releaseDate: '2026-11-21T03:44:01.407Z'
+  - url: NanatopiaPet-Setup-1.6.3.exe
+    sha512: TTyhPanoB0NqpZ0Ve7Mf2eX19THa7WIQ+FrbuI0RkNT+YxHtH78YL80U/v1/UiUeBf4kY7W97q88VrJc64YnZg==
+    size: 104479310
+path: NanatopiaPet-Setup-1.6.3.exe
+sha512: TTyhPanoB0NqpZ0Ve7Mf2eX19THa7WIQ+FrbuI0RkNT+YxHtH78YL80U/v1/UiUeBf4kY7W97q88VrJc64YnZg==
+releaseDate: '2026-11-25T09:26:03.818Z'
