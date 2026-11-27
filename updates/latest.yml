@@ -1,8 +1,8 @@
-version: 1.8.0
+version: 1.8.2
 files:
-  - url: NanatopiaPet-Setup-1.8.0.exe
-    sha512: xjaC3ZtMLtt4LZOvisA0Q28ZFwNqScEn9nptw6i0Hvf5z2fs/H1oep25t2dJAE1NeP4m6iTrx30c0+YJ+JaI2w==
-    size: 96347508
-path: NanatopiaPet-Setup-1.8.0.exe
-sha512: xjaC3ZtMLtt4LZOvisA0Q28ZFwNqScEn9nptw6i0Hvf5z2fs/H1oep25t2dJAE1NeP4m6iTrx30c0+YJ+JaI2w==
-releaseDate: '2026-11-27T19:01:17.171Z'
+  - url: NanatopiaPet-Setup-1.8.2.exe
+    sha512: kGFF18IqWZsX0ImcathO1CYVXVBq8sFR5Qpe1cFzLq/MEgQ6RfKDctWtn2d1NJPb6tMvgLd2UW4MYHstS5Rpfg==
+    size: 96347493
+path: NanatopiaPet-Setup-1.8.2.exe
+sha512: kGFF18IqWZsX0ImcathO1CYVXVBq8sFR5Qpe1cFzLq/MEgQ6RfKDctWtn2d1NJPb6tMvgLd2UW4MYHstS5Rpfg==
+releaseDate: '2026-11-27T19:11:53.512Z'
