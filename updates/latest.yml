@@ -1,8 +1,8 @@
-version: 1.7.0
+version: 1.7.1
 files:
-  - url: NanatopiaPet-Setup-1.7.0.exe
-    sha512: xOHxVoTbUfyE5JhBkRPs3kpWxYtXwzz+hQjARz0PBPfV29xExYNod5grWPrm0aI52yVMnimqgsIA5BSWs7pUrg==
-    size: 104679413
-path: NanatopiaPet-Setup-1.7.0.exe
-sha512: xOHxVoTbUfyE5JhBkRPs3kpWxYtXwzz+hQjARz0PBPfV29xExYNod5grWPrm0aI52yVMnimqgsIA5BSWs7pUrg==
-releaseDate: '2026-11-27T12:47:40.701Z'
+  - url: NanatopiaPet-Setup-1.7.1.exe
+    sha512: xb5PPSz65bgUEI58X0Kzpd5jbBOAfr82noliPLjofUABmMjNz4cAa+eTUW4lqeFlqtk/QXfiqps+0d6YtZNc7g==
+    size: 104796568
+path: NanatopiaPet-Setup-1.7.1.exe
+sha512: xb5PPSz65bgUEI58X0Kzpd5jbBOAfr82noliPLjofUABmMjNz4cAa+eTUW4lqeFlqtk/QXfiqps+0d6YtZNc7g==
+releaseDate: '2026-11-27T13:10:44.348Z'
